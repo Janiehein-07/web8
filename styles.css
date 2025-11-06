@@ -1,0 +1,12 @@
+:root{--max-width:900px;--accent:#2b6cb0}
+body{font-family:Segoe UI,Arial,Helvetica,sans-serif;margin:0;padding:0;display:flex;flex-direction:column;align-items:center}
+header{background:var(--accent);color:#fff;padding:1rem;width:100%;text-align:center}
+main{max-width:var(--max-width);width:100%;padding:1rem}
+.form-section,.list-section{background:#fff;border:1px solid #eee;padding:1rem;margin-bottom:1rem;border-radius:6px}
+label{display:block;margin-bottom:.5rem}
+input,textarea,select{width:100%;padding:.4rem;margin-top:.25rem;border:1px solid #ccc;border-radius:4px}
+button{background:var(--accent);color:#fff;border:none;padding:.5rem 1rem;border-radius:4px;cursor:pointer}
+ul#newsList{list-style:none;padding:0;margin:0}
+ul#newsList li{padding:.75rem;border-bottom:1px solid #f0f0f0}
+ul#newsList li h3{margin:0 0 .25rem 0}
+footer{font-size:.85rem;color:#666;padding:1rem}

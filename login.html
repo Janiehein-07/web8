@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Login - News Portal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="form-section">
+      <h2>Sign in</h2>
+      <form id="loginForm">
+        <label>Username or Email<br /><input id="identifier" required /></label>
+        <label>Password<br /><input id="password" type="password" required /></label>
+        <button type="submit">Login</button>
+      </form>
+      <p>Don't have an account? <a href="/register.html">Register</a></p>
+      <div id="msg"></div>
+    </main>
+    <script src="auth.js"></script>
+  </body>
+</html>
