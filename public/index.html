@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Multi-Language News Portal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Multi-Language News Aggregation Portal</h1>
+      <nav class="topnav">
+        <a href="/login.html">Login</a> |
+        <a href="/register.html">Register</a> |
+        <a href="/dashboard.html">Dashboard</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="form-section">
+        <h2>Add News</h2>
+        <form id="newsForm">
+          <label>Title<br /><input id="title" required /></label>
+          <label>Content<br /><textarea id="content"></textarea></label>
+          <label>Language<br />
+            <select id="language">
+              <option value="en">English</option>
+              <option value="es">Spanish</option>
+              <option value="fr">French</option>
+              <option value="hi">Hindi</option>
+              <option value="zh">Chinese</option>
+            </select>
+          </label>
+          <label>Source<br /><input id="source" /></label>
+          <label>URL<br /><input id="url" type="url" /></label>
+          <label>Published At (ISO)<br /><input id="publishedAt" placeholder="2025-11-06T12:00:00Z" /></label>
+          <button type="submit">Add</button>
+        </form>
+      </section>
+
+      <section class="list-section">
+        <h2>News</h2>
+        <div class="filters">
+          <label>Filter by language:
+            <select id="filterLang">
+              <option value="">-- All --</option>
+              <option value="en">English</option>
+              <option value="es">Spanish</option>
+              <option value="fr">French</option>
+              <option value="hi">Hindi</option>
+              <option value="zh">Chinese</option>
+            </select>
+          </label>
+          <button id="refresh">Refresh</button>
+        </div>
+
+        <ul id="newsList"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <small>Prototype portal — stores multilingual news items (title, content, language, source).</small>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
